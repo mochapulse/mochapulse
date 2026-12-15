@@ -156,7 +156,7 @@
         \LenToUnit{\paperwidth-2 cm-0.2 cm+0.05cm},
         \LenToUnit{\paperheight-1.0 cm}
     ){\vtop{{\null}\makebox[0pt][c]{
-        \small\color{gray}\textit{Last updated in July 2026}\hspace{\widthof{Last updated in September 2024}}
+        \small\color{gray}\textit{Last updated in December 2026}\hspace{\widthof{Last updated in September 2024}}
     }}}%
   }%
 }%
@@ -266,41 +266,67 @@
 
 
     \section{Proyectos}
-        
-        \begin{twocolentry}{
-            \href{https://github.com/dramirezbe/SDR-SpectrumMonitoring-Sensor}{Repo: SDR-Sensor}
-        }
-            \textbf{Sensor IoT para Monitoreo del Espectro}
-            \begin{highlights}
-                \item Desarrollo de firmware para un sistema de monitoreo espectral integrando Raspberry Pi 5 y HackRF SDR. Incluye implementación de protocolos de calibración, sincronización NTP precisa y controladores optimizados para el hardware SDR.
-                \item \textbf{Herramientas:} C, Python, HackRF, Raspberry Pi.
-            \end{highlights}
-        \end{twocolentry}
 
+        \begin{onecolentry}
+            \textbf{EdgeSDR-Nexus (Plataforma de Monitoreo Espectral Edge-to-Cloud)} \hfill \href{https://github.com/dramirezbe/EdgeSDR-Nexus}{Repo: EdgeSDR-Nexus}
+            \begin{highlights}
+                \item Sistema IoT SDR completo para el ente regulador del espectro en Colombia: nodos sensores (Raspberry Pi 5 + HackRF, C99/Python) y plataforma central que analiza mediciones y genera reportes de campañas y cumplimiento.
+                \item Frontend React (monitoreo en vivo, audio WebRTC, SSO Azure AD), backend Node.js (43 endpoints REST + WebSocket), microservicio Python de detección de emisiones y verificación de licencias, TimescaleDB y Docker.
+                \item \textbf{Tecnologías:} TypeScript, React, Node.js, Python (Flask), C99, PostgreSQL/TimescaleDB, Docker, WebRTC.
+            \end{highlights}
+        \end{onecolentry}
 
         \vspace{0.2 cm}
 
-        \begin{twocolentry}{
-            \href{https://github.com/dramirezbe/RPI-DashWake.git}{Repo: RPI-DashWake}
-        }
-            \textbf{RPI-DashWake (Smart Clock)}
+        \begin{onecolentry}
+            \textbf{Sensor IoT para Monitoreo del Espectro} \hfill \href{https://github.com/dramirezbe/SDR-SpectrumMonitoring-Sensor}{Repo: SDR-Sensor}
             \begin{highlights}
-                \item Diseño de un reloj inteligente con monitoreo ambiental integrado (temperatura, humedad y calidad del aire). Cuenta con un servidor web para visualización de métricas en tiempo real y gestión programable de alarmas.
-                \item \textbf{Tecnologías:} C, Python, Arduino, JavaScript.
+                \item Arquitectura híbrida: motor RF en C (adquisición IQ, PSD, demodulación, GPS/LTE, ZMQ) y orquestador Python con máquina de estados (tiempo real, campañas, calibración) y cola de reintentos.
+                \item Calibración autónoma de PPM (emisoras FM y tono piloto), servicios systemd y documentación Doxygen + Sphinx.
+                \item \textbf{Tecnologías:} C, Python, CMake, ZMQ, HackRF, Raspberry Pi 5, systemd.
             \end{highlights}
-        \end{twocolentry}
+        \end{onecolentry}
 
         \vspace{0.2 cm}
 
-        \begin{twocolentry}{
-            \href{https://github.com/dramirezbe/SelfHostedContextCrafter}{Repo: ContextCrafter}
-        }
-            \textbf{SelfHostedContextCrafter (Orquestador de Agentes IA)}
+        \begin{onecolentry}
+            \textbf{CodeAnvil (Harness de Agentes de IA, Metodología V-SIL)} \hfill \href{https://github.com/dramirezbe/codeanvil-gcpds}{Repo: CodeAnvil}
             \begin{highlights}
-                \item Equipo arquitectónico automatizado que orquesta agentes expertos basados en RAG, ejecutándose completamente en hardware local. Digiere datasheets de hardware, documentación de software y protocolos de red para generar contexto estructurado y automatizar flujos de desarrollo.
-                \item \textbf{Tecnologías:} Python, RAG, LLMs locales, LaTeX.
+                \item Lleva una especificación de hardware a un prototipo verificado con cualquier agente (Claude, Codex, OpenCode) mediante la metodología V-SIL: etapas de agentes con compuertas deterministas y humanas.
+                \item Servidor MCP propio para HIL/PIL remoto, validado en un flujo real con HackRF y Raspberry Pi.
+                \item \textbf{Tecnologías:} Python, MCP, agentes LLM, TypeScript, HIL/SIL.
             \end{highlights}
-        \end{twocolentry}
+        \end{onecolentry}
+
+        \vspace{0.2 cm}
+
+        \begin{onecolentry}
+            \textbf{SAMI (Conversión Local de PDF a Markdown)} \hfill \href{https://github.com/dramirezbe/sami-pdf2md-tool}{Repo: SAMI}
+            \begin{highlights}
+                \item PDF a Markdown con ecuaciones LaTeX, tablas y figuras, local y sin API keys (Marker + llama.cpp, CUDA autodetectado). CLI y app de escritorio para Windows y Linux.
+                \item \textbf{Tecnologías:} Python, PyTorch, llama.cpp, JavaScript.
+            \end{highlights}
+        \end{onecolentry}
+
+        \vspace{0.2 cm}
+
+        \begin{onecolentry}
+            \textbf{tinto (Grabador y Transcriptor Local de Reuniones)} \hfill \href{https://github.com/mochapulse/tinto-transcribe-tool}{Repo: tinto}
+            \begin{highlights}
+                \item Captura pasiva de sistema y micrófono, filtrado VAD y transcripción local en tiempo real a Markdown con Whisper (español colombiano) y etiquetado de hablantes.
+                \item \textbf{Tecnologías:} C++, CMake, Whisper, Silero VAD.
+            \end{highlights}
+        \end{onecolentry}
+
+        \vspace{0.2 cm}
+
+        \begin{onecolentry}
+            \textbf{MochaEduCardReporter (Generador de Boletines Escolares)} \hfill \href{https://github.com/mochapulse/MochaEduCardReporter}{Repo: EduCardReporter}
+            \begin{highlights}
+                \item App de escritorio (Tauri v2: Rust + React) que convierte calificaciones Excel/CSV en un boletín PDF por estudiante, con paridad exacta frente a la versión Python previa y actualizaciones firmadas.
+                \item \textbf{Tecnologías:} Rust, Tauri, React, TypeScript.
+            \end{highlights}
+        \end{onecolentry}
 
     \section{Logros Técnicos}
 
@@ -309,29 +335,34 @@
                 \item \textbf{Arquitectura SDR agnóstica:} Diseño de arquitectura para una red de sensores cognitivos, integrando WebRTC para streaming en tiempo real, TimescaleDB para datos históricos y visualización de alto rendimiento en WebGL.
                 \item \textbf{DSP y Calibración SDR:} Desarrollo de algoritmos de calibración iterativa (descenso de gradiente) para corregir el offset de reloj (PPM) en hardware SDR, e implementación de motores DSP personalizados en C99 usando Polyphase Filter Banks (PFB) y \textit{liquid-dsp}.
                 \item \textbf{Telemetría y Profiling en Pi 5:} Ejecución de pruebas de estrés de hardware y perfilado de energía (configuraciones PD/PPS) en Raspberry Pi 5, identificando y mitigando caídas de voltaje bajo cargas concurrentes de LTE y procesamiento de radiofrecuencia.
-                \item \textbf{Automatización con IA (TDD/SDD):} Automatización de flujos de desarrollo mediante agentes de IA con metodologías TDD y SDD, generando código, tests y documentación de forma predictiva. Reducción significativa de tareas repetitivas de boilerplate y validación.
-                \item \textbf{Orquestador de Agentes (SelfHostedContextCrafter):} Desarrollo de un sistema que orquesta agentes expertos basados en RAG en hardware local, capaz de digerir datasheets de hardware y documentación técnica para generar contexto estructurado y automatizar tareas de revisión y despliegue de código.
+                \item \textbf{Automatización con IA (TDD/SDD/V-SIL):} Flujos de desarrollo con agentes de IA bajo TDD, SDD y la metodología propia V-SIL (CodeAnvil), generando código, tests y documentación con compuertas de verificación.
             \end{highlightsforbulletentries}
         \end{onecolentry}
 
         \vspace{0.2 cm}
-    
+
     \section{Tecnologías}
 
         \begin{onecolentry}
-            \textbf{Lenguajes:} C99, C++, Python, JavaScript, TypeScript, Verilog, SQL
+            \textbf{Lenguajes:} C99, C++, Rust, Python, JavaScript, TypeScript, Verilog, SQL
         \end{onecolentry}
 
         \vspace{0.2 cm}
 
         \begin{onecolentry}
-            \textbf{Frameworks y Plataformas:} FastAPI, Django, React, Vite, Node.js, GNU Radio, SoapySDR, HackRF One, FPGAs (Gowin EDA)
+            \textbf{Frameworks y Plataformas:} FastAPI, Flask, Django, Express, React, Vite, Tauri, Node.js, GNU Radio, SoapySDR, HackRF, FPGAs (Gowin EDA)
         \end{onecolentry}
 
         \vspace{0.2 cm}
 
         \begin{onecolentry}
-            \textbf{Infraestructura y Herramientas:} Linux (systemd, Bash), Docker, CMake, ZMQ, WebRTC, TimescaleDB, Git, Sphinx, Doxygen, NTP, Raspberry Pi, GPS/LTE
+            \textbf{Infraestructura y Herramientas:} Linux (systemd, Bash), Docker, nginx, CMake, ZMQ, WebRTC, PostgreSQL/TimescaleDB, Git, Sphinx, Doxygen, NTP, Raspberry Pi, GPS/LTE
+        \end{onecolentry}
+
+        \vspace{0.2 cm}
+
+        \begin{onecolentry}
+            \textbf{IA Aplicada:} Agentes de código, MCP, RAG, LLMs locales (llama.cpp), Whisper, PyTorch
         \end{onecolentry}
 
     \section{Idiomas}
