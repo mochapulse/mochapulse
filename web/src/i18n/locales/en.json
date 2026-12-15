@@ -8,21 +8,21 @@
   },
   "hero": {
     "title": "mochapulse",
-    "subtitle": "Homelab & Embedded Systems Builder",
+    "subtitle": "SDR & Agent-Driven Systems Builder",
     "location": "Manizales, Colombia",
     "learnMore": "Learn more"
   },
   "about": {
     "title": "About",
     "profile": "Profile",
-    "summary": "Personal engineering account for self-hosted infrastructure, embedded firmware, and local AI. I build 24/7 server daemons and telemetry APIs, ESP32 and SDR sensor nodes, on-device AI tools like local meeting transcription, and cross-platform desktop apps with signed installers — end-to-end systems from bare metal to dashboard.",
+    "summary": "Personal engineering account focused on Software Defined Radio and Agent-Driven development: AI agents working inside verified, gated workflows rather than raw LLM prompting. I also build self-hosted infrastructure, ESP32 and SDR sensor nodes, local AI tools like meeting transcription, and cross-platform desktop apps with signed installers, end to end from bare metal to dashboard.",
     "education": "Education",
-    "msc": "MSc in Industrial Automation",
+    "msc": "MSc Student in Industrial Automation",
     "bsc": "BS in Electronic Engineering",
     "institution": "National University of Colombia",
     "mscPeriod": "Jan 2026 - Present",
     "bscPeriod": "Jul 2022 - Jun 2026",
-    "mscDetails": "Research Areas: Artificial Intelligence, Machine Learning applied to RF, Computational Structures, and Optimization",
+    "mscDetails": "Research Areas: Software Defined Radio (SDR) and Machine Learning applied to RF, Agent-Driven development methodologies, Computational Structures, and Optimization",
     "bscDetails1": "Cumulative GPA: 4.2/5.0",
     "bscDetails2": "Focus Areas: Digital Signal Processing (DSP), Software Defined Radio (SDR), Hardware Design, and IoT Systems",
     "accountsTitle": "Two Sites, One Engineer",
@@ -59,7 +59,7 @@
     "languages": "Languages",
     "frameworks": "Frameworks & Platforms",
     "infrastructure": "Infrastructure & Tools",
-    "ai": "Applied AI",
+    "ai": "Agent-Driven Development",
     "spokenLanguages": "Languages"
   },
   "contact": {

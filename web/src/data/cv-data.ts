@@ -1,6 +1,6 @@
 export const personalInfo = {
   name: "mochapulse",
-  title: "Homelab & Embedded Systems Builder",
+  title: "SDR & Agent-Driven Systems Builder",
   location: "Manizales, Colombia",
   email: "mochapulse@gmail.com",
   phone: "+57 3106801331",
@@ -9,7 +9,7 @@ export const personalInfo = {
   githubEdu: "https://github.com/dramirezbe",
   siteEdu: "https://dramirezbe.github.io/dramirezbe/",
   summary:
-    "Personal engineering account for self-hosted infrastructure, embedded firmware, and local AI. I build 24/7 server daemons and telemetry APIs, ESP32 and SDR sensor nodes, on-device AI tools like local meeting transcription, and cross-platform desktop apps with signed installers — end-to-end systems from bare metal to dashboard.",
+    "Personal engineering account focused on Software Defined Radio and Agent-Driven development: AI agents working inside verified, gated workflows rather than raw LLM prompting. I also build self-hosted infrastructure, ESP32 and SDR sensor nodes, local AI tools like meeting transcription, and cross-platform desktop apps with signed installers, end to end from bare metal to dashboard.",
 };
 
 export interface Education {
@@ -21,11 +21,11 @@ export interface Education {
 
 export const education: Education[] = [
   {
-    degree: "MSc in Industrial Automation",
+    degree: "MSc Student in Industrial Automation",
     institution: "National University of Colombia",
     period: "Jan 2026 - Present",
     details: [
-      "Research Areas: Artificial Intelligence, Machine Learning applied to RF, Computational Structures, and Optimization",
+      "Research Areas: Software Defined Radio (SDR) and Machine Learning applied to RF, Agent-Driven development methodologies, Computational Structures, and Optimization",
     ],
   },
   {
@@ -114,8 +114,8 @@ export const skills: SkillCategory[] = [
     ],
   },
   {
-    category: "Applied AI",
-    items: ["Coding agents", "MCP", "RAG", "Local LLMs (llama.cpp)", "Whisper", "PyTorch"],
+    category: "Agent-Driven Development",
+    items: ["Agent harnesses", "V-SIL / SDD / TDD", "MCP", "HIL / SIL", "Local LLMs (llama.cpp)", "Whisper"],
   },
 ];
 

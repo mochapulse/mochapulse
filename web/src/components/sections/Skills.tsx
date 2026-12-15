@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Bot, Code, Cpu, Globe, Mic, Plug, Search, Server } from "lucide-react";
+import { Bot, CircuitBoard, Code, Cpu, Globe, Mic, Plug, Server, Workflow } from "lucide-react";
 import {
   CIcon,
   CplusplusIcon,
@@ -24,7 +24,6 @@ import {
   ExpressIcon,
   NginxIcon,
   PostgresqlIcon,
-  PytorchIcon,
 } from "devicon-kit";
 
 const skillCategories = [
@@ -69,14 +68,14 @@ const skillCategories = [
   },
   {
     key: "ai",
-    icon: <Bot className="size-5 text-primary" />,
+    icon: <Workflow className="size-5 text-primary" />,
     items: [
-      { name: "Coding agents", icon: <Bot className="size-5" /> },
+      { name: "Agent harnesses", icon: <Bot className="size-5" /> },
+      { name: "V-SIL / SDD / TDD", icon: <Workflow className="size-5" /> },
       { name: "MCP", icon: <Plug className="size-5" /> },
-      { name: "RAG", icon: <Search className="size-5" /> },
-      { name: "llama.cpp", icon: <Cpu className="size-5" /> },
+      { name: "HIL / SIL", icon: <CircuitBoard className="size-5" /> },
+      { name: "Local LLMs (llama.cpp)", icon: <Cpu className="size-5" /> },
       { name: "Whisper", icon: <Mic className="size-5" /> },
-      { name: "PyTorch", icon: <PytorchIcon className="size-5" /> },
     ],
   },
 ];

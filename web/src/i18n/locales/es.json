@@ -8,21 +8,21 @@
   },
   "hero": {
     "title": "mochapulse",
-    "subtitle": "Constructor de Sistemas Embebidos y Homelab",
+    "subtitle": "Constructor de Sistemas SDR y Agent-Driven",
     "location": "Manizales, Colombia",
     "learnMore": "Conoce más"
   },
   "about": {
     "title": "Sobre Mí",
     "profile": "Perfil",
-    "summary": "Cuenta personal de ingeniería para infraestructura autoalojada, firmware embebido e IA local. Construyo demonios de servidor 24/7 y APIs de telemetría, nodos sensores ESP32 y SDR, herramientas de IA en dispositivo como transcripción local de reuniones, y apps de escritorio multiplataforma con instaladores firmados — sistemas completos desde el hardware hasta el dashboard.",
+    "summary": "Cuenta personal de ingeniería con enfoque en Radio Definida por Software y desarrollo Agent-Driven: agentes de IA trabajando dentro de flujos verificados y con compuertas, no LLMs en crudo. También construyo infraestructura autoalojada, nodos sensores ESP32 y SDR, herramientas de IA local como transcripción de reuniones y apps de escritorio multiplataforma con instaladores firmados, de extremo a extremo, desde el hardware hasta el dashboard.",
     "education": "Educación",
-    "msc": "Maestría en Automatización Industrial",
+    "msc": "Estudiante de Maestría en Automatización Industrial",
     "bsc": "Ingeniería Electrónica",
     "institution": "Universidad Nacional de Colombia",
     "mscPeriod": "Ene 2026 - Presente",
     "bscPeriod": "Jul 2022 - Jun 2026",
-    "mscDetails": "Áreas de Investigación: Inteligencia Artificial, Aprendizaje de Máquina aplicado a RF, Estructuras Computacionales y Optimización",
+    "mscDetails": "Áreas de Investigación: Radio Definida por Software (SDR) y Aprendizaje de Máquina aplicado a RF, metodologías de desarrollo Agent-Driven, Estructuras Computacionales y Optimización",
     "bscDetails1": "Promedio Acumulado: 4.2/5.0",
     "bscDetails2": "Áreas de Enfoque: Procesamiento Digital de Señales (DSP), Radio Definida por Software (SDR), Diseño de Hardware y Sistemas IoT",
     "accountsTitle": "Dos sitios, un ingeniero",
@@ -59,7 +59,7 @@
     "languages": "Lenguajes",
     "frameworks": "Frameworks y Plataformas",
     "infrastructure": "Infraestructura y Herramientas",
-    "ai": "IA Aplicada",
+    "ai": "Desarrollo Agent-Driven",
     "spokenLanguages": "Idiomas"
   },
   "contact": {
