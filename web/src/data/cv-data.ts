@@ -63,9 +63,9 @@ export const experience: Experience[] = [
     role: "Undergraduate Fellow",
     company: "National University of Colombia",
     location: "Manizales, Colombia",
-    period: "2024",
+    period: "2025-1S and 2026-1S",
     highlights: [
-      "Academic teaching assistant for Signals and Systems and Machine Learning Theory, advising groups of 30+ students",
+      "Academic teaching assistant for Signals and Systems and Machine Learning Theory, advising 60+ students",
       "Design and instruction of hands-on Python workshops for signal analysis and processing, integrating NumPy, SciPy, and Matplotlib",
     ],
   },
