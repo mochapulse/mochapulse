@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Code, Globe, Server } from "lucide-react";
+import { Bot, Code, Cpu, Globe, Mic, Plug, Search, Server } from "lucide-react";
 import {
   CIcon,
   CplusplusIcon,
@@ -18,6 +18,13 @@ import {
   RaspberrypiIcon,
   FastapiIcon,
   DjangoIcon,
+  RustIcon,
+  TauriIcon,
+  FlaskIcon,
+  ExpressIcon,
+  NginxIcon,
+  PostgresqlIcon,
+  PytorchIcon,
 } from "devicon-kit";
 
 const skillCategories = [
@@ -27,6 +34,7 @@ const skillCategories = [
     items: [
       { name: "C99", icon: <CIcon className="size-5" /> },
       { name: "C++", icon: <CplusplusIcon className="size-5" /> },
+      { name: "Rust", icon: <RustIcon className="size-5" /> },
       { name: "Python", icon: <PythonIcon className="size-5" /> },
       { name: "JavaScript", icon: <JavascriptIcon className="size-5" /> },
       { name: "TypeScript", icon: <TypescriptIcon className="size-5" /> },
@@ -38,9 +46,12 @@ const skillCategories = [
     icon: <Globe className="size-5 text-primary" />,
     items: [
       { name: "FastAPI", icon: <FastapiIcon className="size-5" /> },
+      { name: "Flask", icon: <FlaskIcon className="size-5" /> },
       { name: "Django", icon: <DjangoIcon className="size-5" /> },
+      { name: "Express", icon: <ExpressIcon className="size-5" /> },
       { name: "React", icon: <ReactIcon className="size-5" /> },
       { name: "Vite", icon: <ViteIcon className="size-5" /> },
+      { name: "Tauri", icon: <TauriIcon className="size-5" /> },
       { name: "Node.js", icon: <NodejsIcon className="size-5" /> },
     ],
   },
@@ -50,8 +61,22 @@ const skillCategories = [
     items: [
       { name: "Linux", icon: <LinuxIcon className="size-5" /> },
       { name: "Docker", icon: <DockerIcon className="size-5" /> },
+      { name: "nginx", icon: <NginxIcon className="size-5" /> },
+      { name: "PostgreSQL / TimescaleDB", icon: <PostgresqlIcon className="size-5" /> },
       { name: "Git", icon: <GitIcon className="size-5" /> },
       { name: "Raspberry Pi", icon: <RaspberrypiIcon className="size-5" /> },
+    ],
+  },
+  {
+    key: "ai",
+    icon: <Bot className="size-5 text-primary" />,
+    items: [
+      { name: "Coding agents", icon: <Bot className="size-5" /> },
+      { name: "MCP", icon: <Plug className="size-5" /> },
+      { name: "RAG", icon: <Search className="size-5" /> },
+      { name: "llama.cpp", icon: <Cpu className="size-5" /> },
+      { name: "Whisper", icon: <Mic className="size-5" /> },
+      { name: "PyTorch", icon: <PytorchIcon className="size-5" /> },
     ],
   },
 ];
@@ -66,7 +91,7 @@ export function Skills() {
           {t("skills.title")}
         </h2>
 
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2">
           {skillCategories.map((category, index) => (
             <Card key={index}>
               <CardHeader>

@@ -28,6 +28,17 @@ export const projects: Project[] = [
     account: "mochapulse",
   },
   {
+    title: "tinto-transcribe-tool",
+    description:
+      "Passive, local meeting recorder and transcriber. Captures system output and microphone without taking over audio devices, keeps only speech through a VAD gate, and writes real-time Markdown transcripts with local Whisper tuned for Colombian Spanish, plus speaker labeling. Verified one-line installers for Linux and Windows.",
+    technologies: ["C++", "CMake", "Whisper", "Silero VAD", "Diarization"],
+    repoUrl: "https://github.com/mochapulse/tinto-transcribe-tool",
+    public: true,
+    commits: 42,
+    category: "ai",
+    account: "mochapulse",
+  },
+  {
     title: "lan-controller-esp32",
     description:
       "ESP32 firmware built with ESP-IDF v6.0.2. Connects to Wi-Fi, serves an embedded web dashboard with real-time device status and Wake-on-LAN control, and exposes a JSON REST API. Credentials come from an embedded .env — no recompile needed.",
@@ -41,8 +52,8 @@ export const projects: Project[] = [
   {
     title: "MochaEduCardReporter",
     description:
-      "A desktop application that reads Excel or CSV gradebooks and generates student report-card PDFs.",
-    technologies: ["Python", "Tkinter", "PDF", "Excel/CSV"],
+      "Native desktop app (Tauri v2: Rust engine + React UI) that turns a teacher's Excel/CSV gradebook into one PDF report card per student. Replaced an earlier Python version with exact page-for-page parity; ships Windows and Linux packages (.deb, .rpm, AppImage) with signed, verified updates.",
+    technologies: ["Rust", "Tauri", "React", "TypeScript", "PDF", "Excel/CSV"],
     repoUrl: "https://github.com/mochapulse/MochaEduCardReporter",
     public: true,
     commits: 33,

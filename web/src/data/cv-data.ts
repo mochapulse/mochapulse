@@ -9,7 +9,7 @@ export const personalInfo = {
   githubEdu: "https://github.com/dramirezbe",
   siteEdu: "https://dramirezbe.github.io/dramirezbe/",
   summary:
-    "Personal engineering account for self-hosted infrastructure, embedded firmware, and local AI. I build 24/7 server daemons and telemetry APIs, ESP32 and SDR sensor nodes, personal cloud storage, and on-device LLM tooling — end-to-end systems that run a homelab from bare metal to dashboard.",
+    "Personal engineering account for self-hosted infrastructure, embedded firmware, and local AI. I build 24/7 server daemons and telemetry APIs, ESP32 and SDR sensor nodes, on-device AI tools like local meeting transcription, and cross-platform desktop apps with signed installers — end-to-end systems from bare metal to dashboard.",
 };
 
 export interface Education {
@@ -79,19 +79,22 @@ export interface SkillCategory {
 export const skills: SkillCategory[] = [
   {
     category: "Languages",
-    items: ["C99", "C++", "Python", "JavaScript", "TypeScript", "Verilog", "SQL"],
+    items: ["C99", "C++", "Rust", "Python", "JavaScript", "TypeScript", "Verilog", "SQL"],
   },
   {
     category: "Frameworks & Platforms",
     items: [
       "FastAPI",
+      "Flask",
       "Django",
+      "Express",
       "React",
       "Vite",
+      "Tauri",
       "Node.js",
       "GNU Radio",
       "SoapySDR",
-      "HackRF One",
+      "HackRF",
       "FPGAs (Gowin EDA)",
     ],
   },
@@ -100,14 +103,19 @@ export const skills: SkillCategory[] = [
     items: [
       "Linux",
       "Docker",
+      "nginx",
       "CMake",
       "ZMQ",
       "WebRTC",
-      "TimescaleDB",
+      "PostgreSQL/TimescaleDB",
       "Git",
       "Raspberry Pi",
       "GPS/LTE",
     ],
+  },
+  {
+    category: "Applied AI",
+    items: ["Coding agents", "MCP", "RAG", "Local LLMs (llama.cpp)", "Whisper", "PyTorch"],
   },
 ];
 
