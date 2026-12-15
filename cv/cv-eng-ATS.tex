@@ -1,0 +1,83 @@
+% ATS-friendly resume: single column, plain text, no tables, icons, columns,
+% or page header/footer. Build with: latexmk -pdf cv-eng-ATS.tex
+\documentclass[10pt, letterpaper]{article}
+
+\usepackage[top=1.3cm, bottom=1.3cm, left=1.6cm, right=1.6cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[scaled]{helvet}           % Helvetica (Arial-equivalent metrics)
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{enumitem}
+\usepackage[hidelinks, pdftitle={David Ramirez Betancourth - Resume},
+            pdfauthor={David Ramirez Betancourth},
+            pdfsubject={Electronic Engineer - SDR and Agent-Driven Development},
+            pdfkeywords={SDR, DSP, IoT, HackRF, Raspberry Pi, C, Python, HIL, MCP, AI agents}]{hyperref}
+
+% Selectable, copyable text (glyph-to-Unicode map)
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\raggedright
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\urlstyle{same}
+
+\setlist[itemize]{label=\textbullet, leftmargin=1.2em, topsep=1pt, itemsep=0pt, parsep=1pt}
+
+\newcommand{\cvsection}[1]{%
+  \vspace{5pt}{\large\bfseries #1}\par\vspace{1pt}\hrule\vspace{4pt}}
+\newcommand{\cventry}[2]{{\bfseries #1}\par #2\par}
+
+\begin{document}
+
+{\LARGE\bfseries David Ramírez Betancourth}\par
+\vspace{2pt}
+{\large Electronic Engineer | Software Defined Radio (SDR) | Agent-Driven Development}\par
+\vspace{3pt}
+Manizales, Colombia | +57 310 680 1331 | dramirezbe@unal.edu.co\par
+\url{linkedin.com/in/david-ramirez-betancourth-b5ba80279} | \url{github.com/dramirezbe}\par
+
+\cvsection{Professional Summary}
+Electronic Engineer and M.Sc. student in Industrial Automation with 2+ years of research and development experience in Software Defined Radio (SDR) and Internet of Things (IoT) systems. Key skills: C firmware for real-time IQ acquisition and Digital Signal Processing (DSP), edge-to-cloud spectrum monitoring platforms, and Agent-Driven development with AI agents, Hardware in the Loop (HIL), and verification gates.
+
+\cvsection{Work Experience}
+\cventry{Researcher and Developer}{GCPDS Research Group | Manizales, Colombia | 10/2024 -- Present}
+\begin{itemize}
+  \item Developed C/Python firmware for an IoT spectrum monitoring sensor on HackRF One and Raspberry Pi 5: real-time IQ acquisition in C, Python orchestration, and WebRTC streaming.
+  \item Implemented autonomous clock-error (PPM) calibration using gradient descent and C99 DSP engines with Polyphase Filter Banks (PFB) and liquid-dsp.
+  \item Built the platform backend with a REST API (FastAPI), a TimescaleDB time-series database, and a real-time spectrum dashboard.
+  \item Ran hardware stress tests and power profiling on Raspberry Pi 5, mitigating voltage drops under concurrent LTE and RF workloads.
+  \item Developed a mobile application to deploy and validate image segmentation models.
+\end{itemize}
+\vspace{3pt}
+\cventry{Undergraduate Fellow (Teaching Assistant)}{National University of Colombia | Manizales, Colombia | 2024}
+\begin{itemize}
+  \item Teaching assistant for Signals and Systems and Machine Learning Theory, supporting groups of 30+ students.
+  \item Designed and taught hands-on Python workshops (NumPy, SciPy, Matplotlib) for signal analysis and processing.
+\end{itemize}
+
+\cvsection{Projects}
+\begin{itemize}
+  \item \textbf{EdgeSDR-Nexus:} edge-to-cloud spectrum monitoring platform for the Colombian spectrum regulator. SDR nodes (Raspberry Pi 5 + HackRF, C99/Python), Node.js backend with 43 REST endpoints, Python regulatory-compliance microservice, PostgreSQL/TimescaleDB, and Docker.
+  \item \textbf{CodeAnvil:} Agent-Driven harness (V-SIL methodology) that takes a hardware spec to a verified prototype with any AI coding agent. Model Context Protocol (MCP) server for remote HIL testing; 400+ commits.
+  \item \textbf{SAMI:} local PDF-to-Markdown conversion with LaTeX equations, tables, and figures (Marker + llama.cpp, CUDA); CLI and desktop app.
+  \item \textbf{tinto:} local meeting recorder and transcriber in C++ with Whisper, voice activity detection (VAD), and speaker labeling.
+  \item \textbf{MochaEduCardReporter:} Tauri desktop app (Rust + React) that generates PDF report cards from Excel/CSV.
+\end{itemize}
+
+\cvsection{Education}
+\cventry{M.Sc. in Industrial Automation (in progress)}{National University of Colombia | 01/2026 -- Present | Focus: SDR, machine learning applied to RF, and Agent-Driven methodologies}
+\vspace{3pt}
+\cventry{B.S. in Electronic Engineering}{National University of Colombia | 07/2022 -- 06/2026 | Cumulative GPA: 4.2/5.0}
+
+\cvsection{Skills}
+\textbf{Programming languages:} C99, C++, Rust, Python, TypeScript, JavaScript, Verilog, SQL\par
+\textbf{SDR and RF:} Software Defined Radio (SDR), Digital Signal Processing (DSP), HackRF One, GNU Radio, SoapySDR, liquid-dsp, GPS/LTE\par
+\textbf{Agent-Driven development:} AI coding agents, Spec-Driven Development (SDD), Test-Driven Development (TDD), Model Context Protocol (MCP), Hardware in the Loop (HIL), Software in the Loop (SIL), local LLMs (llama.cpp), RAG\par
+\textbf{Backend and frontend:} FastAPI, Flask, Django, Node.js, Express, React, Vite, Tauri\par
+\textbf{Infrastructure:} Linux (systemd, Bash), Docker, nginx, CMake, ZMQ, WebRTC, PostgreSQL/TimescaleDB, Git, Raspberry Pi, FPGA (Gowin EDA)\par
+\textbf{Languages:} Spanish (native), English (intermediate, B1)\par
+
+\end{document}

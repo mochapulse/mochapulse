@@ -1,0 +1,83 @@
+% Hoja de vida en formato ATS: una columna, texto plano, sin tablas, iconos,
+% columnas ni encabezado/pie de pagina. Compilar con: latexmk -pdf cv-spa-ATS.tex
+\documentclass[10pt, letterpaper]{article}
+
+\usepackage[top=1.3cm, bottom=1.3cm, left=1.6cm, right=1.6cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[scaled]{helvet}           % Helvetica (metricas equivalentes a Arial)
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{enumitem}
+\usepackage[hidelinks, pdftitle={David Ramirez Betancourth - Hoja de vida},
+            pdfauthor={David Ramirez Betancourth},
+            pdfsubject={Ingeniero Electronico - SDR y Desarrollo Agent-Driven},
+            pdfkeywords={SDR, DSP, IoT, HackRF, Raspberry Pi, C, Python, HIL, MCP, agentes de IA}]{hyperref}
+
+% Texto seleccionable y copiable (mapa Unicode de glifos)
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\raggedright
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\urlstyle{same}
+
+\setlist[itemize]{label=\textbullet, leftmargin=1.2em, topsep=1pt, itemsep=0pt, parsep=1pt}
+
+\newcommand{\cvsection}[1]{%
+  \vspace{5pt}{\large\bfseries #1}\par\vspace{1pt}\hrule\vspace{4pt}}
+\newcommand{\cventry}[2]{{\bfseries #1}\par #2\par}
+
+\begin{document}
+
+{\LARGE\bfseries David Ramírez Betancourth}\par
+\vspace{2pt}
+{\large Ingeniero Electrónico | Radio Definida por Software (SDR) | Desarrollo Agent-Driven}\par
+\vspace{3pt}
+Manizales, Colombia | +57 310 680 1331 | dramirezbe@unal.edu.co\par
+\url{linkedin.com/in/david-ramirez-betancourth-b5ba80279} | \url{github.com/dramirezbe}\par
+
+\cvsection{Perfil profesional}
+Ingeniero Electrónico y estudiante de Maestría en Automatización Industrial con más de 2 años de experiencia en investigación y desarrollo de sistemas de Radio Definida por Software (SDR) e Internet de las Cosas (IoT). Competencias clave: firmware en C para adquisición IQ y Procesamiento Digital de Señales (DSP) en tiempo real, plataformas edge-to-cloud de monitoreo del espectro, y desarrollo Agent-Driven con agentes de IA, Hardware in the Loop (HIL) y compuertas de verificación.
+
+\cvsection{Experiencia laboral}
+\cventry{Investigador y Desarrollador}{Grupo de Investigación GCPDS | Manizales, Colombia | 10/2024 -- Actualidad}
+\begin{itemize}
+  \item Desarrollé el firmware C/Python de un sensor IoT de monitoreo del espectro con HackRF One y Raspberry Pi 5: adquisición IQ en tiempo real en C, orquestación en Python y streaming WebRTC.
+  \item Implementé calibración autónoma del error de reloj (PPM) con descenso de gradiente y motores DSP en C99 con Polyphase Filter Banks (PFB) y liquid-dsp.
+  \item Implementé el backend de la plataforma con API REST (FastAPI), base de datos de series temporales TimescaleDB y dashboard espectral en tiempo real.
+  \item Ejecuté pruebas de estrés y perfilado de energía en Raspberry Pi 5, mitigando caídas de voltaje bajo cargas concurrentes de LTE y RF.
+  \item Desarrollé una aplicación móvil para el despliegue y la validación de modelos de segmentación de imágenes.
+\end{itemize}
+\vspace{3pt}
+\cventry{Becario de Pregrado (Monitor Académico)}{Universidad Nacional de Colombia | Manizales, Colombia | 2024}
+\begin{itemize}
+  \item Monitor académico de Señales y Sistemas y de Teoría de Aprendizaje de Máquina para grupos de más de 30 estudiantes.
+  \item Diseñé e impartí talleres prácticos de Python (NumPy, SciPy, Matplotlib) para análisis y procesamiento de señales.
+\end{itemize}
+
+\cvsection{Proyectos}
+\begin{itemize}
+  \item \textbf{EdgeSDR-Nexus:} plataforma edge-to-cloud de monitoreo del espectro para el ente regulador colombiano. Nodos SDR (Raspberry Pi 5 + HackRF, C99/Python), backend Node.js con 43 endpoints REST, microservicio Python de cumplimiento normativo, PostgreSQL/TimescaleDB y Docker.
+  \item \textbf{CodeAnvil:} harness Agent-Driven (metodología V-SIL) que lleva una especificación de hardware a un prototipo verificado con cualquier agente de código. Servidor Model Context Protocol (MCP) para pruebas HIL remotas; más de 400 commits.
+  \item \textbf{SAMI:} conversión local de PDF a Markdown con ecuaciones LaTeX, tablas y figuras (Marker + llama.cpp, CUDA); CLI y app de escritorio.
+  \item \textbf{tinto:} grabador y transcriptor local de reuniones en C++ con Whisper, detección de voz (VAD) y etiquetado de hablantes.
+  \item \textbf{MochaEduCardReporter:} app de escritorio Tauri (Rust + React) que genera boletines PDF desde Excel/CSV.
+\end{itemize}
+
+\cvsection{Educación}
+\cventry{Maestría en Automatización Industrial (en curso)}{Universidad Nacional de Colombia | 01/2026 -- Actualidad | Enfoque: SDR, aprendizaje de máquina aplicado a RF y metodologías Agent-Driven}
+\vspace{3pt}
+\cventry{Ingeniería Electrónica}{Universidad Nacional de Colombia | 07/2022 -- 06/2026 | Promedio acumulado: 4.2/5.0}
+
+\cvsection{Habilidades}
+\textbf{Lenguajes de programación:} C99, C++, Rust, Python, TypeScript, JavaScript, Verilog, SQL\par
+\textbf{SDR y RF:} Radio Definida por Software (SDR), Procesamiento Digital de Señales (DSP), HackRF One, GNU Radio, SoapySDR, liquid-dsp, GPS/LTE\par
+\textbf{Desarrollo Agent-Driven:} agentes de IA para código, Spec-Driven Development (SDD), Test-Driven Development (TDD), Model Context Protocol (MCP), Hardware in the Loop (HIL), Software in the Loop (SIL), LLMs locales (llama.cpp), RAG\par
+\textbf{Backend y frontend:} FastAPI, Flask, Django, Node.js, Express, React, Vite, Tauri\par
+\textbf{Infraestructura:} Linux (systemd, Bash), Docker, nginx, CMake, ZMQ, WebRTC, PostgreSQL/TimescaleDB, Git, Raspberry Pi, FPGA (Gowin EDA)\par
+\textbf{Idiomas:} Español (nativo), Inglés (intermedio, B1)\par
+
+\end{document}
